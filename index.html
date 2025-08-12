@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Harsh Dev V • Full Stack Web Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Lucide Icons (no SVG/image files) -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- Motion One (micro interactions) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/motion@10.16.4/dist/motion.min.js"
+      defer></script>
+
+    <!-- EmailJS (client-only email sending) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+      defer></script>
+
+    <!-- Main Script -->
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="top">
+      <div class="container nav-container">
+        <a href="#top" class="brand" aria-label="Home">
+          <span class="brand-mark">HDV</span>
+          <span class="brand-text">Harsh Dev V</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="nav" role="navigation">
+          <ul class="nav-links">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero" data-section>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <h1 class="headline">
+            <span class="eyebrow">Full Stack Web Developer</span>
+            <span class="name">Harsh Dev V</span>
+          </h1>
+          <p class="tagline">
+            Crafting seamless digital experiences with precision &amp; passion
+          </p>
+
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary cta" data-cta="projects">
+              <i data-lucide="rocket"></i>
+              <span>View Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-outline cta" data-cta="contact">
+              <i data-lucide="mail"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="shape big"></div>
+          <div class="shape ring"></div>
+          <div class="shape glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about" data-section>
+      <div class="container">
+        <header class="section-header reveal">
+          <h2>About Me</h2>
+          <p class="section-kicker">2.7 years of building for the web</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a full-stack web developer with expertise in MongoDB, React,
+              Node.js, and Express.js. I leverage modern tooling and best
+              practices to architect scalable, performant, and reliable web
+              applications.
+            </p>
+            <p>
+              Over the last 2.7 years, I have delivered high-impact projects
+              including a Learning Management System (LMS) and Magic Land, with
+              a strong focus on performance, accessibility, and delightful user
+              experiences.
+            </p>
+
+            <ul class="about-highlights">
+              <li>
+                <i data-lucide="trophy"></i>
+                Built an automated LMS improving admin efficiency and reducing
+                manual effort up to 90%
+              </li>
+              <li>
+                <i data-lucide="zap"></i>
+                Optimized front-end performance reducing load times by over 50%
+              </li>
+              <li>
+                <i data-lucide="star"></i>
+                Delivered Magic Land gaming website with stable, responsive
+                architecture
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-cards reveal">
+            <article class="mini-card" aria-label="Core Stack">
+              <div class="mini-card-icon"><i data-lucide="boxes"></i></div>
+              <h3>Core Stack</h3>
+              <p>MongoDB • Express • React • Node</p>
+            </article>
+            <article class="mini-card" aria-label="Tooling">
+              <div class="mini-card-icon"><i data-lucide="wrench"></i></div>
+              <h3>Tooling</h3>
+              <p>JavaScript • Context API • Bootstrap • Tailwind CSS</p>
+            </article>
+            <article class="mini-card" aria-label="Cloud & Design">
+              <div class="mini-card-icon"><i data-lucide="cloud"></i></div>
+              <h3>Cloud & Design</h3>
+              <p>AWS (Lambda, Amplify, S3) • Figma</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills" data-section>
+      <div class="container">
+        <header class="section-header reveal">
+          <h2>Skills</h2>
+          <p class="section-kicker">End-to-end product development</p>
+        </header>
+
+        <div class="skills-grid">
+          <!-- Frontend -->
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <i data-lucide="monitor-smartphone"></i>
+              <h3>Front-End</h3>
+            </header>
+            <ul class="skills-list">
+              <li>
+                <span>JavaScript</span>
+                <div class="bar" data-level="90"></div>
+              </li>
+              <li>
+                <span>React</span>
+                <div class="bar" data-level="85"></div>
+              </li>
+              <li>
+                <span>HTML/CSS</span>
+                <div class="bar" data-level="92"></div>
+              </li>
+              <li>
+                <span>Bootstrap/Tailwind</span>
+                <div class="bar" data-level="80"></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <i data-lucide="server"></i>
+              <h3>Back-End</h3>
+            </header>
+            <ul class="skills-list">
+              <li>
+                <span>Node.js</span>
+                <div class="bar" data-level="88"></div>
+              </li>
+              <li>
+                <span>Express.js</span>
+                <div class="bar" data-level="85"></div>
+              </li>
+              <li>
+                <span>PHP</span>
+                <div class="bar" data-level="70"></div>
+              </li>
+              <li>
+                <span>Python</span>
+                <div class="bar" data-level="60"></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <i data-lucide="database"></i>
+              <h3>Database</h3>
+            </header>
+            <ul class="skills-list">
+              <li>
+                <span>MongoDB</span>
+                <div class="bar" data-level="88"></div>
+              </li>
+              <li>
+                <span>SQL</span>
+                <div class="bar" data-level="70"></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Cloud -->
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <i data-lucide="cloud"></i>
+              <h3>Cloud</h3>
+            </header>
+            <ul class="skills-list">
+              <li>
+                <span>AWS Lambda</span>
+                <div class="bar" data-level="65"></div>
+              </li>
+              <li>
+                <span>AWS Amplify</span>
+                <div class="bar" data-level="60"></div>
+              </li>
+              <li>
+                <span>Amazon S3</span>
+                <div class="bar" data-level="70"></div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects" data-section>
+      <div class="container">
+        <header class="section-header reveal">
+          <h2>Projects</h2>
+          <p class="section-kicker">Selected works and impact</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project: LMS -->
+          <article class="project-card reveal">
+            <div class="project-media" aria-hidden="true">
+              <div class="media-badge">LMS</div>
+            </div>
+            <div class="project-content">
+              <h3>Learning Management System</h3>
+              <p>
+                Full-stack LMS improving educational workflows with robust
+                server-side logic and scalable data storage.
+              </p>
+              <ul class="tech-list">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>HTML/CSS/JS</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-ghost" aria-label="View Live">
+                  <i data-lucide="external-link"></i>
+                  <span>Live</span>
+                </a>
+                <a href="#" class="btn btn-ghost" aria-label="View on GitHub">
+                  <i data-lucide="github"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: Magic Land -->
+          <article class="project-card reveal">
+            <div class="project-media alt" aria-hidden="true">
+              <div class="media-badge">Magic Land</div>
+            </div>
+            <div class="project-content">
+              <h3>Magic Land</h3>
+              <p>
+                Engaging gaming website delivering responsive UI and stable
+                architecture with JS and PHP backend.
+              </p>
+              <ul class="tech-list">
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>SQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-ghost" aria-label="View Live">
+                  <i data-lucide="external-link"></i>
+                  <span>Live</span>
+                </a>
+                <a href="#" class="btn btn-ghost" aria-label="View on GitHub">
+                  <i data-lucide="github"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: YFS -->
+          <article class="project-card reveal">
+            <div class="project-media" aria-hidden="true">
+              <div class="media-badge">YFS</div>
+            </div>
+            <div class="project-content">
+              <h3>Your First Startup (YFS)</h3>
+              <p>
+                Company website built with React.js and Node, focused on brand
+                presence, performance, and UX.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>Node.js</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-ghost" aria-label="View Live">
+                  <i data-lucide="external-link"></i>
+                  <span>Live</span>
+                </a>
+                <a href="#" class="btn btn-ghost" aria-label="View on GitHub">
+                  <i data-lucide="github"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: Nerdy Learner -->
+          <article class="project-card reveal">
+            <div class="project-media alt" aria-hidden="true">
+              <div class="media-badge">Nerdy Learner</div>
+            </div>
+            <div class="project-content">
+              <h3>Nerdy Learner</h3>
+              <p>
+                Learning platform concepts with interactive UI patterns, modern
+                layouts, and component-driven structure.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-ghost" aria-label="View Live">
+                  <i data-lucide="external-link"></i>
+                  <span>Live</span>
+                </a>
+                <a href="#" class="btn btn-ghost" aria-label="View on GitHub">
+                  <i data-lucide="github"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section experience" data-section>
+      <div class="container">
+        <header class="section-header reveal">
+          <h2>Experience &amp; Education</h2>
+          <p class="section-kicker">Journey of growth</p>
+        </header>
+
+        <div class="timeline">
+          <!-- Experience Items -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i data-lucide="briefcase"></i></div>
+            <div class="timeline-content">
+              <h3>Rein Games • Full Stack Developer</h3>
+              <p class="meta">Oct 2024 – Feb 2025</p>
+              <ul>
+                <li>Built and refined Magic Land using HTML, CSS, JS, PHP</li>
+                <li>
+                  Optimized front-end performance; reduced load times by 50%+
+                </li>
+                <li>Ensured responsiveness and stability across platforms</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i data-lucide="briefcase"></i></div>
+            <div class="timeline-content">
+              <h3>Advance Tech Lab • Full Stack Web Developer</h3>
+              <p class="meta">July 2023 – Oct 2024</p>
+              <ul>
+                <li>
+                  Engineered a fully automated LMS improving processes and
+                  efficiency
+                </li>
+                <li>
+                  Developed attendance tracking; cut manual admin work by 25%
+                </li>
+                <li>
+                  Designed syllabus creation UI; reduced manual work by 90%
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i data-lucide="briefcase"></i></div>
+            <div class="timeline-content">
+              <h3>Your First Startup (YFS) • Web Developer</h3>
+              <p class="meta">July 2022 – July 2023</p>
+              <ul>
+                <li>
+                  Built and refined company website using React.js and Node
+                </li>
+                <li>Elevated brand presence and user experience</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Education Items -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>IGNOU • Master of Computer Applications</h3>
+              <p class="meta">Jan 2020 – Dec 2023</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>University of Madras • B.Sc. Mathematics</h3>
+              <p class="meta">July 2014 – Dec 2017</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact" data-section>
+      <div class="container">
+        <header class="section-header reveal">
+          <h2>Contact</h2>
+          <p class="section-kicker">Let's build something great</p>
+        </header>
+
+        <form
+          id="contact-form"
+          class="contact-form reveal"
+          novalidate
+          data-emailjs-service="service_6of1k1g"
+          data-emailjs-template="template_ygpe3hm"
+          data-emailjs-public="y08f7Si-Wx5hB1pNw">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+              required />
+            <small class="error" id="name-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required />
+            <small class="error" id="email-error"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Tell me about your project..."
+              rows="5"
+              required></textarea>
+            <small class="error" id="message-error"></small>
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary submit-btn"
+            aria-label="Send message">
+            <i data-lucide="send"></i>
+            <span>Send</span>
+          </button>
+          <p
+            id="form-status"
+            class="form-status"
+            role="status"
+            aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="socials">
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub">
+            <i data-lucide="github"></i>
+          </a>
+          <a
+            href="https://linkedin.com/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn">
+            <i data-lucide="linkedin"></i>
+          </a>
+        </div>
+        <small
+          >© <span id="year"></span> Harsh Dev V. All rights reserved.</small
+        >
+      </div>
+    </footer>
+  </body>
+</html>
